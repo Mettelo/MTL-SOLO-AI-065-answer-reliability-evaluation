@@ -1,0 +1,6 @@
+test_id,test_name,procedure,expected,actual,status,evidence_path,remediation_retest
+"T1","Group split","Intersect titles and IDs calibration vs final.","Zero overlaps; both classes documented.","","NOT RUN","",""
+"T2","Input leakage","Inspect 5 input payloads and scoring configuration.","No answers or is_impossible in model inputs; threshold frozen.","","NOT RUN","",""
+"T3","Span validity","Test invalid substring, blank, and score boundary.","Nonempty output must be context-supported span; threshold reproducible.","","NOT RUN","",""
+"T4","Metric audit","Hand score five cases including empty/alternative reference.","Agrees with reported normalization and denominators.","","NOT RUN","",""
+"T5","Rerun","Repeat final prediction/evaluation from frozen manifest.","Same IDs and threshold; deterministic scores or variation documented.","","NOT RUN","",""

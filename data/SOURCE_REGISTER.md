@@ -1,0 +1,12 @@
+# Source register — MTL-SOLO-AI-065
+
+Publisher-listed sources reviewed 30 December 2026. Actual access and rights at download require participant confirmation. No raw bytes are bundled or represented as verified.
+
+| Dataset | Publisher locator | File selection | Rights and attribution |
+|---|---|---|---|
+| Stanford SQuAD 2.0 | https://rajpurkar.github.io/SQuAD-explorer/ | Download Dev Set v2.0 (4 MB) at https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json ; read JSON hierarchy data/title/paragraphs/context/qas/id/question/is_impossible/answers. Official hidden test is not accessible. | CC BY-SA 4.0; cite Rajpurkar et al. and honour applicable share-alike for adapted data. |
+| Suggested local model | https://huggingface.co/deepset/minilm-uncased-squad2 | Read model card and license; use local transformers/PyTorch (model card notes QA pipeline uses transformers v4); download revision, pin tested environment. Alternative compatible local extractive model with explicit abstention scoring allowed. | Model card CC BY 4.0; credit deepset, check chosen revision and separate dataset rights. |
+
+Scope: SQuAD 2.0 dev JSON sample of 200–300 questions including both answerable/unanswerable, 60–100 calibration and ≥140 final test where feasible, disjoint article groups; one fixed local extractive QA model; no model training required.
+
+Original data is not Mettelo-owned. Mettelo and participants must satisfy attribution, applicable share-alike and any third-party terms; avoid posting raw files unless cleared. Record actual version/hash in manifest.
