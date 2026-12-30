@@ -10,3 +10,11 @@ Publisher-listed sources reviewed 30 December 2026. Actual access and rights at 
 Scope: SQuAD 2.0 dev JSON sample of 200–300 questions including both answerable/unanswerable, 60–100 calibration and ≥140 final test where feasible, disjoint article groups; one fixed local extractive QA model; no model training required.
 
 Original data is not Mettelo-owned. Mettelo and participants must satisfy attribution, applicable share-alike and any third-party terms; avoid posting raw files unless cleared. Record actual version/hash in manifest.
+
+
+### Direct access and exact file selection
+
+- **[SQuAD 2.0 dev JSON](https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json)** — Save as data/raw/dev-v2.0.json; official dev only.
+- **[MiniLM QA model card and weights](https://huggingface.co/deepset/minilm-uncased-squad2)** — Download local model through transformers; read CC BY licence, record revision; no paid API.
+
+The direct file URLs above are publisher-listed links; some binary endpoints cannot be opened by the review crawler. If a link changes or a download fails, use the original publisher landing page and the indicated release/file name (do not silently substitute a different vintage). Record actual download, hash and licence. For interactive geographic downloads use the named catalogue or exact title; no raw data is bundled.

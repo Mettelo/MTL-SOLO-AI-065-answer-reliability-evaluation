@@ -30,3 +30,6 @@ submission/              # completed evidence index
 config/splits.csv: id,article,split; evaluation/predictions.csv: id,method,answerability,prediction,score,abstain,exact_match,token_f1; outputs/metrics.csv; reference excerpts stored only in accordance with licence.
 
 Use clear relative paths and preserve data licensing. Add files as you implement; placeholders are not completed work.
+
+
+The master also contains `project/PRACTICAL_WALKTHROUGH.md`, the recommended implementation pathway.
